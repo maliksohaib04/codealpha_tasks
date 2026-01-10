@@ -1,4 +1,4 @@
-# 🎵 MusicWave (Web)
+# 🎵 MusicWave 
 
 A modern music player web application built with **HTML, CSS, and JavaScript**.
 
