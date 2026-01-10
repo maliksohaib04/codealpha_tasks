@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MusicWave</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUTH PAGE -->
+<div id="authPage" class="auth-page hidden">
+  <h1>MusicWave</h1>
+  <div class="auth-box">
+    <h2 id="authTitle">Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button id="authBtn">Login</button>
+    <p id="toggleAuth">Don't have an account? Sign Up</p>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="app">
+
+<nav class="navbar">
+  <div class="logo">MusicWave</div>
+  <input type="text" id="search" placeholder="Search songs...">
+
+  <div class="nav-actions">
+    <button id="loginBtn">Login</button>
+    <button id="signupBtn">Sign Up</button>
+    <button id="logout" class="hidden">Logout</button>
+  </div>
+</nav>
+
+<div class="app">
+<aside class="sidebar">
+  <h3>Your Library</h3>
+  <ul>
+    <li id="likedSongsBtn">❤️ Liked Songs</li>
+  </ul>
+
+  <div class="playlist-section">
+    <button id="createPlaylistBtn">➕ Create Playlist</button>
+    <ul id="playlistList"></ul>
+  </div>
+</aside>
+
+
+  <main class="main">
+    <h2>All Songs</h2>
+    <div class="song-grid" id="songGrid"></div>
+  </main>
+</div>
+
+<footer class="player">
+
+  <!-- LEFT -->
+  <div class="song-info">
+    <img id="cover">
+    <div>
+      <p id="title"></p>
+      <span id="artist"></span>
+    </div>
+    <button id="like">♡</button>
+  </div>
+
+  <!-- CENTER -->
+  <div class="controls">
+    <div class="buttons">
+      <button id="shuffle">🔀</button>
+      <button id="prev">⏮</button>
+      <button id="play">▶</button>
+      <button id="next">⏭</button>
+      <button id="repeat">🔁</button>
+      <button id="addToPlaylist">➕</button>
+    </div>
+
+    <div class="time">
+      <span id="current">0:00</span>
+
+      <div class="progress-container" id="progress-container">
+        <div class="progress" id="progress"></div>
+      </div>
+
+      <span id="duration">0:00</span>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="volume">
+    🔊 <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+  </div>
+
+  <audio id="audio"></audio>
+</footer>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

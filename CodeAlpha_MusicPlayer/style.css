@@ -1,0 +1,308 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #121212;
+  color: white;
+}
+
+/* AUTH */
+.auth-page {
+  height: 100vh;
+  background: #121212;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-box {
+  background: #181818;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.auth-box input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  background: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-box p {
+  margin-top: 10px;
+  color: #b3b3b3;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: #000;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar input {
+  margin: 0 20px;
+  flex: 1;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+}
+
+.nav-actions button {
+  margin-left: 10px;
+  background: none;
+  color: white;
+  border: 1px solid white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* LAYOUT */
+.app {
+  display: flex;
+  height: calc(100vh - 160px);
+}
+
+.sidebar {
+  width: 220px;
+  background: #000;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 10px 0;
+  color: #b3b3b3;
+  cursor: pointer;
+}
+
+.sidebar .active {
+  color: white;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* SONG CARDS */
+.song-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.song-card {
+  background: #181818;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.song-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.song-card p {
+  margin: 8px 0 0;
+}
+
+.song-card span {
+  font-size: 13px;
+  color: #b3b3b3;
+}
+
+.song-card:hover {
+  background: #282828;
+}
+
+/* PLAYER */
+.player {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  padding: 12px 20px;
+  background: #111;
+}
+
+
+
+.song-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+
+.song-info img {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+.buttons button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.progress-container {
+  width: 300px;
+  height: 4px;
+  background: #555;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.progress {
+  height: 100%;
+  width: 0;
+  background: #1db954;
+}
+
+.volume input {
+  width: 100px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+  .progress-container {
+    width: 150px;
+  }
+}
+
+#like {
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color:  white;
+}
+
+#like.liked {
+  color: #ff4da6; /* Spotify pink */
+}
+
+.playlist-section {
+  margin-top: 20px;
+}
+
+.playlist-section button {
+  width: 100%;
+  padding: 6px;
+  background: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#playlistList li {
+  margin-top: 8px;
+  cursor: pointer;
+  color: #b3b3b3;
+}
+
+#playlistList li:hover {
+  color: white;
+}
+.playlist-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.playlist-item span {
+  cursor: pointer;
+  color: #b3b3b3;
+}
+
+.playlist-item span:hover {
+  color: white;
+}
+
+.delete-playlist {
+  color: #ff4d4d;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-playlist:hover {
+  color: red;
+}
+
+.time {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.progress-container {
+  flex: 1;
+  height: 4px;
+  background: #404040;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background: white;
+  border-radius: 2px;
+}
+
