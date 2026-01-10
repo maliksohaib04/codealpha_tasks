@@ -1,4 +1,4 @@
-# 🧮 Calculator (Web)
+# 🧮 Calculator 
 
 A modern scientific calculator built with **HTML, CSS, and JavaScript** featuring degree-based trigonometry, keyboard support, and calculation history.
 
